@@ -1,0 +1,66 @@
+<DOCTYPE html>
+<html>
+<head>
+    <title>Form Page</title>
+
+    <style>
+        body {
+            background-color: #f0f8ff
+            font-family: Arial. sans-serif
+        }
+
+        .form-box {
+            backgound: white;
+            width: 350px;
+            padding: 20px;
+            margin: 50px auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            color: #2c7be5
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2c7be5;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1a5fcc;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="form-box">
+        <h1>หน้า Form ของฉัน</h1>
+        <p>Lab 7 ทำเสร็จ</p>
+
+        <form method="POST">
+            {% csrf_token %}
+            ชื่อ:
+            <input type="text" name="name">
+
+            Email:
+            <input type="email" name="email">
+
+            <button type="submit">ส่งข้อมูล</button>
+        </form>
+    </div>
+</body>
+</html>
